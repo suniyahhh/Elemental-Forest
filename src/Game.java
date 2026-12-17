@@ -4,7 +4,6 @@ import java.awt.geom.AffineTransform;
 import java.util.ArrayList;
 import game2D.*;
 
-// Student ID: 3057635
 
 @SuppressWarnings("serial")
 
