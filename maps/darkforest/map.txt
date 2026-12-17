@@ -1,0 +1,50 @@
+128 20 32 32
+// The first line should contain the width and height of the
+// map and the width and height of each tile. A list of character to
+// tile mappings is then provided where each character is preceded by a
+// # character. The dot character always defaults to a blank space 
+// Note that the referenced files should be in the same directory as the
+// tile map.
+#b=w17.png
+#p=w19.png
+#q=w16.png
+#r=w25.png
+#s=w14.png
+#t=w27.png
+#l=w08.png
+#m=w20.png
+#h=w05.png
+#j=w06.png
+#k=w07.png
+#e=w13.png
+#d=d0.png
+#c=d1.png
+#g=
+#w=w31.png
+#x=w32.png
+#y=w33.png
+#z=w35.png
+// The actual tile map is preceded by the #map line
+#map
+bbsooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooqbbbb
+bbs..............................................................................................o.........................qbbbb
+bbs...........................d..................................................................o.........................qbbbb
+bbs.........ddd.........hjjjjjkyxyzhjk...........................................................o.........................qbbbb
+bbs.......hjjjjjjjjjk............................................................................o.........................qbbbb
+bbs.d.............qbs.........................d..................................................o.........................qbbbb
+bbshjjk...........qbs.......................hjjjjjjjjk...........................................o.........................qbbbb
+bbs...............qbs................hjjk...................g...dd...........dd.......c..g.......o.........................qbbbb
+bbs...............qbs.......................................hjjjjjjjjjjjjjjkwxxyxyzhjjjjjk.......o........hjjjjjk..........qbbbb
+bbs......dddd.....qbs........d......g............................................................o.........................qbbbb
+bbshjjjjjjjjjjjjjjjjjjjjjjkwxxxyzhjjk................hjjjk.......................................o.........................qbbbb
+bbs..............................................................................................o....hjkwzyyzhj...........qbbbb
+bbs.............................................g.........d............g....................dd...o.........................qbbbb
+bbs................................d....hjjjk...hjjjjjjjjjjjjjjjjjjjjjjk....................dd...o.............hjjjjjjjjjjkqbbbb
+bbs.............g...dd...........hjjjk..................................................hjjjjjjjjjk........................qbbbb
+bbs.............hjjkwyxzhjk...................d..................................hjjk............o.........................qbbbb
+bbs..........g.................................g..............dd.............g...................o.........................qbbbb
+bbrpppppppppppllllllllpppppppppppppppllllllllllppppppppppppppppppppppppppppppplllllllllllllllllpppppllllllllllllllllllllllptbbbb
+bbbbbbbbbbbbbbmmmmmmmmbbbbbbbbbbbbbbbmmmmmmmmmmbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbmmmmmmmmmmmmmmmmmbbbbbmmmmmmmmmmmmmmmmmmmmmmbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+
+
